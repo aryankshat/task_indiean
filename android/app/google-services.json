@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "905227640185",
+    "project_id": "task-indiean",
+    "storage_bucket": "task-indiean.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905227640185:android:7401c3411a7dcc7630e3a8",
+        "android_client_info": {
+          "package_name": "com.example.task_indiean"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0FyG2BAI3tCWwnPCQfZXHoeja_Mtiuck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
